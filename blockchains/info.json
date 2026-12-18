@@ -15,11 +15,11 @@
       "blockchain": "ethereum",
       "chainId": 1,
       "list": "assets.mainnet.json",
-      "timestamp": "2026-12-01T06:04:59.806Z",
+      "timestamp": "2026-12-18T13:04:59.806Z",
       "version": {
         "major": 0,
-        "minor": 6,
-        "patch": 10
+        "minor": 7,
+        "patch": 0
       }
     },
     {
