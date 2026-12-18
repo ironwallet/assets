@@ -2033,7 +2033,7 @@
             "externalId": "celsius-degree-token",
             "logoUri": "assets/clswxohan07338cuhutp9qb3q/logo.png",
             "name": "Celsius Network",
-            "status": "active",
+            "status": "disabled",
             "symbol": "cel",
             "type": "Polygon"
         },
@@ -4036,10 +4036,10 @@
     "logoUri": "",
     "name": "Iron Wallet: Polygon",
     "status": "active",
-    "timestamp": "2026-12-01T06:04:59.806Z",
+    "timestamp": "2026-12-18T13:04:59.806Z",
     "version": {
         "major": 0,
         "minor": 3,
-        "patch": 6
+        "patch": 7
     }
 }

@@ -7671,7 +7671,7 @@
             "externalId": "olympique-de-marseille-fan-token",
             "logoUri": "assets/cf1f46f41b5d540dab49441d8/logo.png",
             "name": "Olympique de Marseille Fan Token",
-            "status": "active",
+            "status": "disabled",
             "symbol": "OM",
             "type": "Base",
             "address": "0xa5073C2e9CA348C0550198b582aF50Ec7F2a48D4",
@@ -7686,7 +7686,7 @@
             "externalId": "everton-fan-token",
             "logoUri": "assets/c0189e29e14f04f3c9acbaddf/logo.png",
             "name": "Everton Fan Token",
-            "status": "active",
+            "status": "disabled",
             "symbol": "EFC",
             "type": "Base",
             "address": "0xBB8157c24E1aefA3d98120357286b9fc5F75CA53",
@@ -7696,10 +7696,10 @@
     "logoUri": "",
     "name": "Iron Wallet: Base",
     "status": "active",
-    "timestamp": "2026-12-01T06:04:59.806Z",
+    "timestamp": "2026-12-18T13:04:59.806Z",
     "version": {
         "major": 0,
         "minor": 2,
-        "patch": 3
+        "patch": 4
     }
 }

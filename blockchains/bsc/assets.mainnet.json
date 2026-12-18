@@ -18101,7 +18101,7 @@
       "externalId": "moderna-ondo-tokenized",
       "logoUri": "assets/cmtlq2jml00tzqcfmphdnkep0/logo.png",
       "name": "Moderna (Ondo Tokenized)",
-      "status": "active",
+      "status": "disabled",
       "symbol": "mrnaon",
       "type": "BEP20"
     },
@@ -18686,7 +18686,7 @@
       "externalId": "bending-spoons-bstocks-tokenized-stock",
       "logoUri": "assets/c93a6430dad5d472580378e1e/logo.png",
       "name": "Bending Spoons (bStocks Tokenized Stock)",
-      "status": "active",
+      "status": "disabled",
       "symbol": "BSPB",
       "type": "BEP20"
     }
@@ -18694,10 +18694,10 @@
   "logoUri": "",
   "name": "Iron Wallet: Binance Smart Chain",
   "status": "active",
-  "timestamp": "2026-12-01T06:04:59.806Z",
+  "timestamp": "2026-12-18T13:04:59.806Z",
   "version": {
     "major": 0,
     "minor": 3,
-    "patch": 9
+    "patch": 10
   }
 }

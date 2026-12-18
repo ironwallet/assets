@@ -9128,7 +9128,7 @@
             "externalId": "celsius-degree-token",
             "logoUri": "assets/clswxoari00p98cuhra5exdfe/logo.png",
             "name": "Celsius Network",
-            "status": "active",
+            "status": "disabled",
             "symbol": "cel",
             "type": "ERC20"
         },
@@ -23986,10 +23986,10 @@
     "logoUri": "",
     "name": "Iron Wallet: Ethereum",
     "status": "active",
-    "timestamp": "2026-12-01T06:04:59.806Z",
+    "timestamp": "2026-12-18T13:04:59.806Z",
     "version": {
         "major": 0,
-        "minor": 6,
-        "patch": 10
+        "minor": 7,
+        "patch": 0
     }
 }
