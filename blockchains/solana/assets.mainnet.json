@@ -12231,7 +12231,7 @@
             "externalId": "olympique-de-marseille-fan-token",
             "logoUri": "assets/cebb4d76104334cd9bcbd10b6/logo.png",
             "name": "Olympique de Marseille Fan Token",
-            "status": "active",
+            "status": "disabled",
             "symbol": "OM",
             "type": "Solana",
             "address": "FDLkS4zH5rGmD7q7qGfzhmzPgQJ88jcX1JFT5nfdNTjg",
@@ -12246,7 +12246,7 @@
             "externalId": "everton-fan-token",
             "logoUri": "assets/c64ebf35aed9a4ff6bee29201/logo.png",
             "name": "Everton Fan Token",
-            "status": "active",
+            "status": "disabled",
             "symbol": "EFC",
             "type": "Solana",
             "address": "HomA6eCphSyYBEPEEGj8xtjehstxj1B6xE46A78HFPAb",
@@ -12256,10 +12256,10 @@
     "logoUri": "",
     "name": "Iron Wallet: Solana",
     "status": "active",
-    "timestamp": "2026-12-01T06:04:59.806Z",
+    "timestamp": "2026-12-18T13:04:59.806Z",
     "version": {
         "major": 0,
         "minor": 4,
-        "patch": 9
+        "patch": 10
     }
 }
